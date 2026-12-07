@@ -1,57 +1,83 @@
-# Olá 👋, eu sou o Marcelo Telles
+<p align="center">
+  <img src="assets/board.svg" width="100%" alt="Placa de circuito com o nome Marcelo Telles, QA Automation Engineer. Um chip central envia sinais para seis pontos de teste (E2E web, API REST, regressão, contrato, BDD e pipeline CI) e cada LED acende verde até mostrar 6 de 6 checks passando.">
+</p>
 
-### 🎓 Engenheiro de Computação · 🧪 QA Automation Engineer · 💡 IT Consultant
+Sou **QA Automation Engineer na Accenture**. Desenho e mantenho suítes de teste E2E e de API que protegem fluxos críticos de negócio, com Cypress, Playwright e Postman rodando no pipeline do Azure DevOps.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/marcelosftelles)
-[![Email](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marcelosftelles@gmail.com)
+Venho da eletrônica e do suporte de infraestrutura, então penso em qualidade como penso em uma placa: cada ponto de teste existe para provar que o sinal chega onde deveria, antes de chegar no cliente.
 
----
+### O que eu faço
 
-## 🧑‍💻 Sobre mim
+- Suítes E2E com **Cypress** e **Playwright** cobrindo jornadas críticas e regressão
+- Testes de API validando regra de negócio, contrato de resposta e status HTTP
+- **Postman Runner** com captura dinâmica de token e provisionamento de massa de testes
+- Cenários BDD em Gherkin, escritos em português, com **Cucumber**
+- Ferramentas internas e agents que dão autonomia ao time nas validações do dia a dia
+- IA e prompt engineering para escrever scripts mais legíveis e baratos de manter
 
-- 🔭 Atualmente trabalho com **QA Automation** — criando e mantendo testes de regressão com **Cypress + Cucumber**
-- 🏢 Dono da **Telles IT** — consultoria e suporte em tecnologia
-- 🌱 Sempre explorando ferramentas de **IA aplicada a produtividade** (GitHub Copilot, Cursor, Claude)
-- 💬 Me pergunte sobre: **Cypress, Testes Automatizados, JavaScript, Python, C**
-- 📫 Contato: **marcelosftelles@gmail.com**
+### Lista de materiais
 
----
+| Ref | Componente | Onde entra |
+| :-- | :-- | :-- |
+| U1 | Cypress | E2E e regressão |
+| U2 | Playwright | E2E em vários navegadores |
+| U3 | Postman | Testes de API e massa de dados |
+| U4 | Cucumber e Gherkin | Cenários BDD |
+| U5 | Azure DevOps | Pipelines, boards e gestão de bugs |
+| U6 | Tosca Commander | Automação baseada em modelo |
+| J1 | JavaScript, TypeScript, Python, SQL | Linguagens dos testes e das ferramentas |
+| J2 | HTML, CSS, JavaScript | Frontend: entendo o DOM que eu automatizo |
+| J3 | Git e GitHub | Versionamento e revisão |
+| X1 | Copilot, Claude, prompt engineering | Criação e manutenção de scripts com IA |
 
-## 🛠️ Tech Stack
+### Histórico de revisões
 
-### 🧪 QA & Testing
-![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
-![Cucumber](https://img.shields.io/badge/Cucumber-23D96C?style=for-the-badge&logo=cucumber&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azure-devops&logoColor=white)
+| Rev | Período | Função | Onde |
+| :-- | :-- | :-- | :-- |
+| **C** | 2025 até hoje | QA Automation Engineer | Accenture Brasil |
+| B | 2025 | Analista de Sistemas de TI | AkzoNobel |
+| A | 2023 a 2024 | Estagiário de Suporte de TI | Secretaria de Defesa Social PE |
 
-### 💻 Linguagens
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+### Formação
 
-### 🗄️ Banco de Dados
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+- Engenharia da Computação na UNINASSAU, conclusão prevista para 2026
+- Quality Engineer Training pela Accenture Academy, 2025
+- Estudando para a certificação **ISTQB CTFL v4.0**
+- Inglês **B2**, espanhol básico
 
-### ☁️ Cloud & DevOps
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Contato
 
-### 🛠️ Ferramentas
-![VSCode](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+Aberto a oportunidades em QA Automation, remoto ou híbrido, a partir de Recife.
 
----
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-marcelosftelles-2E1A4F?style=flat-square&labelColor=1C0F33)](https://www.linkedin.com/in/marcelosftelles/)
+[![Email](https://img.shields.io/badge/Email-marcelosftelles%40gmail.com-2E1A4F?style=flat-square&logo=gmail&logoColor=D9B45A&labelColor=1C0F33)](mailto:marcelosftelles@gmail.com)
 
-## 📊 GitHub Stats
+<details>
+<summary><b>Read in English</b></summary>
 
-![Marcelo's GitHub Stats](https://github-readme-stats.vercel.app/api?username=marcelosftelles&show_icons=true&theme=tokyonight&hide_border=true)
+<br>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=marcelosftelles&layout=compact&theme=tokyonight&hide_border=true)
+I'm a **QA Automation Engineer at Accenture**. I design and maintain E2E and API test suites that guard business critical flows, with Cypress, Playwright and Postman running in Azure DevOps pipelines.
 
----
+I come from electronics and infrastructure support, so I think about quality the way I think about a circuit board: every test point is there to prove the signal reaches where it should, before it reaches the customer.
 
-*"Quality is not an act, it is a habit."* — Aristotle
+**What I do**
+
+- E2E suites with **Cypress** and **Playwright** covering critical journeys and regression
+- API tests validating business rules, response contracts and HTTP status codes
+- **Postman Runner** automation with dynamic token capture and test data provisioning
+- BDD scenarios in Gherkin with **Cucumber**
+- Internal tools and agents that give the team autonomy in daily validations
+- AI and prompt engineering to keep scripts readable and cheap to maintain
+
+**Stack:** Cypress, Playwright, Postman, Cucumber, Azure DevOps, Tosca Commander, JavaScript, TypeScript, Python, SQL, HTML, CSS, Git.
+
+**Experience:** QA Automation Engineer at Accenture Brasil (2025 to present), IT Systems Analyst at AkzoNobel (2025), IT Support Intern at Pernambuco's Department of Social Defense (2023 to 2024).
+
+**Education:** Computer Engineering at UNINASSAU (expected 2026), Accenture Academy Quality Engineer Training (2025), currently preparing for **ISTQB CTFL v4.0**.
+
+**Languages:** Portuguese (native), English (**B2**), Spanish (basic).
+
+Open to QA Automation roles, remote or hybrid.
+
+</details>
